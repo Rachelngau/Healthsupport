@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitalCode - Bác sĩ Số của bạn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>TƯ VẤN<span> SỨC KHỎE</span></h1>
+            <p>Hệ thống hỗ trợ giảm cân y khoa</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-group">
+                <input type="number" id="weight" placeholder="Cân nặng (kg)" step="0.1">
+                <input type="number" id="height" placeholder="Chiều cao (cm)" step="0.1">
+                <button onclick="calculateHealth()">Phân tích ngay</button>
+            </div>
+        </section>
+
+        <section id="result-section" class="hidden">
+            <div class="card bmi-card">
+                <h3>Chỉ số BMI của bạn</h3>
+                <div id="bmi-value">0.0</div>
+                <p id="bmi-status"></p>
+            </div>
+
+            <div class="advice-grid">
+                <div class="card">
+                    <h4>🥗 Chế độ ăn đề xuất</h4>
+                    <div id="diet-advice"></div>
+                </div>
+                <div class="card">
+                    <h4>🏃 Bài tập đề xuất</h4>
+                    <div id="workout-advice"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
